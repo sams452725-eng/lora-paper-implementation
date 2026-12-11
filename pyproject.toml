@@ -1,0 +1,17 @@
+[project]
+name = "lora-from-scratch"
+version = "0.1.0"
+description = "From-scratch PyTorch implementation of LoRA: Low-Rank Adaptation of Large Language Models"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,8 @@
+torch>=2.2
+transformers>=4.44
+datasets>=2.20
+numpy>=1.26
+# optional: reference comparison / QLoRA
+peft>=0.12
+bitsandbytes>=0.43; platform_system == "Linux"
+accelerate>=0.33
